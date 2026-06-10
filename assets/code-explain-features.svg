@@ -1,0 +1,43 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">代码解析小助手功能概览</title>
+  <desc id="desc">四个功能卡片：整体结构、从零开始、逐句解释、PNG 学习卡。</desc>
+  <rect width="1080" height="1080" rx="40" fill="#F8FBFF"/>
+  <text x="90" y="132" fill="#123047" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="58" font-weight="800">功能概览</text>
+  <text x="90" y="184" fill="#50677A" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="28">从代码到可复习的学习卡片</text>
+
+  <rect x="90" y="250" width="410" height="300" rx="28" fill="white" stroke="#D9E7F7" stroke-width="2"/>
+  <rect x="128" y="300" width="120" height="92" rx="16" fill="#EAF4FF"/>
+  <path d="M160 330 L138 346 L160 362" stroke="#2F80ED" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M216 330 L238 346 L216 362" stroke="#2F80ED" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M198 320 L178 372" stroke="#35C27D" stroke-width="8" stroke-linecap="round"/>
+  <text x="128" y="458" fill="#123047" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="38" font-weight="800">整体结构</text>
+  <text x="128" y="503" fill="#50677A" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24">先看输入、输出和主流程</text>
+
+  <rect x="580" y="250" width="410" height="300" rx="28" fill="white" stroke="#D9E7F7" stroke-width="2"/>
+  <rect x="626" y="318" width="92" height="54" rx="14" fill="#EAFBF2"/>
+  <rect x="742" y="300" width="92" height="54" rx="14" fill="#EAFBF2"/>
+  <rect x="858" y="282" width="92" height="54" rx="14" fill="#EAFBF2"/>
+  <path d="M718 345 H742" stroke="#35C27D" stroke-width="7" stroke-linecap="round"/>
+  <path d="M834 327 H858" stroke="#35C27D" stroke-width="7" stroke-linecap="round"/>
+  <text x="626" y="458" fill="#123047" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="38" font-weight="800">从零开始</text>
+  <text x="626" y="503" fill="#50677A" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24">一步步推导代码怎么写</text>
+
+  <rect x="90" y="630" width="410" height="300" rx="28" fill="white" stroke="#D9E7F7" stroke-width="2"/>
+  <circle cx="184" cy="744" r="54" fill="#FFF8E6"/>
+  <path d="M222 782 L260 820" stroke="#F2B84B" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="184" cy="744" r="30" stroke="#F2B84B" stroke-width="10"/>
+  <rect x="292" y="694" width="122" height="18" rx="9" fill="#D6E7FA"/>
+  <rect x="292" y="733" width="152" height="18" rx="9" fill="#D6E7FA"/>
+  <rect x="292" y="772" width="98" height="18" rx="9" fill="#D6E7FA"/>
+  <text x="128" y="838" fill="#123047" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="38" font-weight="800">逐句解释</text>
+  <text x="128" y="883" fill="#50677A" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24">讲清这是什么和为什么</text>
+
+  <rect x="580" y="630" width="410" height="300" rx="28" fill="white" stroke="#D9E7F7" stroke-width="2"/>
+  <rect x="638" y="694" width="112" height="146" rx="16" fill="#EAF4FF" stroke="#BFD9FF" stroke-width="2"/>
+  <rect x="702" y="670" width="112" height="146" rx="16" fill="#EAFBF2" stroke="#BEEBD0" stroke-width="2"/>
+  <rect x="766" y="694" width="112" height="146" rx="16" fill="#FFF8E6" stroke="#FFE0A3" stroke-width="2"/>
+  <rect x="728" y="704" width="58" height="10" rx="5" fill="#35C27D"/>
+  <rect x="728" y="730" width="48" height="10" rx="5" fill="#35C27D"/>
+  <text x="626" y="838" fill="#123047" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="38" font-weight="800">PNG 学习卡</text>
+  <text x="626" y="883" fill="#50677A" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24">图文并排，方便复习分享</text>
+</svg>

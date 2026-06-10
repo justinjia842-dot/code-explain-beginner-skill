@@ -1,0 +1,4 @@
+interface:
+  display_name: "代码解析小助手"
+  short_description: "Beginner code explanations with visual PNG learning cards"
+  default_prompt: "用代码解析小助手解释这段代码，并生成清晰的 PNG 学习卡。"

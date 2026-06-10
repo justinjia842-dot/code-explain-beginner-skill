@@ -1,0 +1,33 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">代码解析小助手介绍图</title>
+  <desc id="desc">代码片段转化为结构讲解、流程图、变量表和 PNG 学习卡的横幅插图。</desc>
+  <rect width="1280" height="720" rx="36" fill="#F8FBFF"/>
+  <circle cx="1084" cy="92" r="132" fill="#DFF7EA"/>
+  <circle cx="190" cy="628" r="154" fill="#E7F0FF"/>
+  <rect x="84" y="86" width="1112" height="548" rx="32" fill="white" stroke="#D9E7F7" stroke-width="2"/>
+  <text x="132" y="164" fill="#123047" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="50" font-weight="800">代码解析小助手</text>
+  <text x="132" y="210" fill="#456073" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25">把代码讲给零基础也能懂</text>
+
+  <rect x="132" y="270" width="432" height="252" rx="22" fill="#102A43"/>
+  <rect x="132" y="270" width="432" height="50" rx="22" fill="#173B59"/>
+  <circle cx="168" cy="295" r="8" fill="#FF8A80"/>
+  <circle cx="194" cy="295" r="8" fill="#FFD166"/>
+  <circle cx="220" cy="295" r="8" fill="#8CE99A"/>
+  <text x="168" y="364" fill="#9FEAF9" font-family="'SFMono-Regular', Consolas, monospace" font-size="25">def solve():</text>
+  <text x="198" y="408" fill="#DCEEFF" font-family="'SFMono-Regular', Consolas, monospace" font-size="25">n = img_size // patch</text>
+  <text x="198" y="452" fill="#DCEEFF" font-family="'SFMono-Regular', Consolas, monospace" font-size="25">tokens = n * n + 1</text>
+  <text x="198" y="496" fill="#9FEAF9" font-family="'SFMono-Regular', Consolas, monospace" font-size="25">print(tokens, dim)</text>
+
+  <path d="M605 392 C645 392 661 392 699 392" stroke="#2F80ED" stroke-width="8" stroke-linecap="round"/>
+  <path d="M687 370 L718 392 L687 414" stroke="#2F80ED" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="748" y="250" width="352" height="78" rx="18" fill="#EAF4FF" stroke="#BFD9FF" stroke-width="2"/>
+  <text x="784" y="299" fill="#123047" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700">整体结构</text>
+  <rect x="748" y="356" width="352" height="78" rx="18" fill="#EAFBF2" stroke="#BEEBD0" stroke-width="2"/>
+  <text x="784" y="405" fill="#123047" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700">逐句解释</text>
+  <rect x="748" y="462" width="352" height="78" rx="18" fill="#FFF8E6" stroke="#FFE0A3" stroke-width="2"/>
+  <text x="784" y="511" fill="#123047" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700">PNG 学习卡</text>
+
+  <rect x="823" y="572" width="206" height="24" rx="12" fill="#2F80ED"/>
+  <rect x="1045" y="572" width="58" height="24" rx="12" fill="#35C27D"/>
+</svg>
